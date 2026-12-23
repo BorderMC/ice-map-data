@@ -18,3 +18,5 @@
 {"action":"line.created","entityId":3,"data":{"id":3,"name":"Grand Line Underground","company":1,"color":"#ff9a47","stations":[],"points":[[4929,-44,2654],[4929,64,1158]]}}
 {"action":"line.created","entityId":4,"data":{"id":4,"name":"Grand Line","company":1,"color":"#d772e4","stations":[6,7,8,10,9],"points":[[4928,64,2654],[4941,64,2654],[4941,64,1090],[5770,64,1090],[2882,64,1090],[2882,64,4200],[3038,64,4200],[2882,64,4200],[2882,64,4544]]}}
 {"action":"line.deleted","entityId":3,"data":{"id":3,"name":"Grand Line Underground","company":1,"color":"#ff9a47","stations":[],"points":[[4929,-44,2654],[4929,64,1158]]}}
+{"action":"station.created","entityId":11,"data":{"id":11,"name":"Rome","type":"station","position":[2882,73,143]}}
+{"action":"line.created","entityId":5,"data":{"id":5,"name":"Timothy Memorial Line","company":2,"color":"#ff0000","stations":[11],"points":[[2882,73,143],[2882,73,1090]]}}
